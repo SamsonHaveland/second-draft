@@ -43,3 +43,7 @@ Built after auditing an existing AI writing app. Things done differently here:
 - All buttons and selects are at least 44px tall.
 - No cookie banner, analytics or third-party requests.
 - The server only accepts requests from its own page on localhost, so another site open in your browser cannot spend your API credits.
+
+## Licence
+
+MIT. See [LICENSE](LICENSE).
