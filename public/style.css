@@ -85,7 +85,7 @@ header { display: flex; align-items: center; gap: 12px; padding: 16px 24px; bord
 
 .msg { white-space: pre-wrap; overflow-wrap: anywhere; }
 .msg.user { background: var(--panel); border-radius: 6px; padding: 12px 16px; }
-.msg.assistant { font: 1.0625rem/1.65 var(--draft); border-left: 3px solid var(--accent); padding: 4px 0 4px 18px; }
+.msg.assistant { font: 1.0625rem/1.65 var(--draft); }
 .msg.pending { color: var(--muted); font-style: italic; }
 .tools { display: flex; gap: 8px; margin-top: -8px; }
 .tools button { min-height: 44px; }
