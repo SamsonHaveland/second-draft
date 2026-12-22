@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Second Draft</title>
+<meta name="description" content="A writing assistant for the messages, emails, replies and stories you would rather not write.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#prompt">Skip to the writing box</a>
+
+<aside id="sidebar" aria-label="Chats and people">
+  <div class="brand">Second Draft</div>
+  <button id="new-chat" type="button" class="primary">New draft</button>
+
+  <nav aria-label="Chats">
+    <h2>Chats</h2>
+    <ul id="chat-list"></ul>
+    <p id="no-chats" class="hint">Your drafts will be listed here.</p>
+  </nav>
+
+  <section aria-labelledby="people-h">
+    <h2 id="people-h">People you write to</h2>
+    <ul id="people-list"></ul>
+    <form id="person-form">
+      <label for="person-name">Name</label>
+      <input id="person-name" required maxlength="80" autocomplete="off">
+      <label for="person-notes">Who they are to you, and how you talk to them</label>
+      <textarea id="person-notes" rows="2" maxlength="1000"></textarea>
+      <button type="submit">Add person</button>
+    </form>
+  </section>
+
+  <div class="theme">
+    <label for="theme">Theme</label>
+    <select id="theme">
+      <option value="auto">Match device</option>
+      <option value="light">Light</option>
+      <option value="dark">Dark</option>
+    </select>
+  </div>
+</aside>
+
+<main>
+  <header>
+    <button id="menu" type="button" aria-controls="sidebar" aria-expanded="false">Menu</button>
+    <h1 id="title">What do you need written?</h1>
+    <button id="delete-chat" type="button" hidden>Delete chat</button>
+  </header>
+
+  <div id="thread" aria-live="polite"></div>
+
+  <form id="composer">
+    <div class="options">
+      <label for="format">Kind</label>
+      <select id="format">
+        <option value="message">Message</option>
+        <option value="email">Email</option>
+        <option value="reply">Reply</option>
+        <option value="post">Post</option>
+        <option value="story">Story</option>
+      </select>
+      <label for="person">For</label>
+      <select id="person"></select>
+    </div>
+    <textarea id="prompt" rows="3" aria-label="What you need written" placeholder="Say what you need. Paste anything you are replying to."></textarea>
+    <div class="actions">
+      <span class="hint">Enter sends. Shift+Enter adds a line. Drafts can be wrong: check names, dates and amounts.</span>
+      <button id="stop" type="button" hidden>Stop</button>
+      <button id="send" type="submit" class="primary">Write it</button>
+    </div>
+  </form>
+</main>
+
+<script src="app.js"></script>
+</body>
+</html>
